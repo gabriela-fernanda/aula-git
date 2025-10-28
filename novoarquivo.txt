@@ -1,2 +1,4 @@
 aula git linha 1
 adicionei a segunda linha
+
+adicionei a linha na branch 2
